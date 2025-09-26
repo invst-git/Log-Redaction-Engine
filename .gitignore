@@ -1,0 +1,92 @@
+# ---------------------------
+# Python / Build Artifacts
+# ---------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+.eggs/
+*.egg-info/
+dist/
+build/
+wheels/
+*.whl
+
+# ---------------------------
+# Virtual Environments / Env
+# ---------------------------
+.venv/
+venv/
+.env
+.env.*
+.python-version
+
+# ---------------------------
+# Test / Coverage / Tool Caches
+# ---------------------------
+.pytest_cache/
+.coverage*
+htmlcov/
+.tox/
+.mypy_cache/
+.pytype/
+.ruff_cache/
+.cache/
+
+# ---------------------------
+# Editors / IDE
+# ---------------------------
+.vscode/
+.idea/
+*.code-workspace
+
+# ---------------------------
+# OS Junk
+# ---------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------------------------
+# Logs & Temporary Files
+# ---------------------------
+logs/
+tmp/
+*.tmp
+*.log
+!data/sample.log
+!data/sample.json
+
+# ---------------------------
+# Generated Redaction Artifacts
+# ---------------------------
+dfa_cache/
+metrics/
+audit/
+bench/out_*
+bench/*.redacted.*
+bench/*.tmp
+
+# ---------------------------
+# Compiled / Binary
+# ---------------------------
+*.so
+*.dll
+*.dylib
+*.exe
+
+# ---------------------------
+# Packaging / Installer
+# ---------------------------
+*.spec
+
+# ---------------------------
+# Misc Archives
+# ---------------------------
+*.zip
+*.har
+
+# ---------------------------
+# Visualizations (generated)
+# ---------------------------
+viz/
+*.dot

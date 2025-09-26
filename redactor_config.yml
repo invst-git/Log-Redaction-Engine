@@ -1,0 +1,23 @@
+policy_version: "v1.0"
+
+# I/O & streaming
+input_encoding: utf-8-sig   # strip BOM on decode
+io_errors: ignore
+strip_bom: true
+normalize_newlines: true
+chunk_size_bytes: 65536       # 64 KiB streaming chunks
+overlap_bytes: 96             # cross-chunk safety
+leftmost_longest: true
+
+# Normalization & case policy
+unicode_normalization: "NFKC"
+pan_case_sensitive: true      # PAN must be uppercase
+validator_policy: "mask_on_fail"   # or "strict"
+card_mask_policy: "mask_on_fail"   # mask if Luhn fails
+
+# Policy controls
+keep_last4_for_cards: true
+keep_email_domain: true
+allow_domains: []
+deny_patterns:
+  - "(?i)dummy|testonly"
